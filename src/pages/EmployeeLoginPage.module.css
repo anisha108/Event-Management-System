@@ -1,0 +1,86 @@
+/* EmployeeLoginPage.module.css */
+.loginContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f9;
+}
+
+.loginBox {
+  display: flex;
+  flex-direction: row;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.loginImage {
+  width: 240px; /* Reduced from 300px */
+  height: 100%;
+  padding-top: 35px; /* Adjusted to maintain nice spacing */
+  padding-left: 30px;
+}
+
+.loginImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.loginForm {
+  padding: 30px;
+  width: 350px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #7c3aed;
+}
+
+.inputGroup {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #ddd;
+  padding: 10px;
+}
+
+.inputGroup input {
+  flex-grow: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 8px;
+}
+
+.icon {
+  font-size: 20px;
+  margin-right: 10px;
+  color: #7c3aed;
+}
+
+.loginButton {
+  width: 100%;
+  padding: 12px;
+  background-color: #7c3aed;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.loginButton:hover {
+  background-color: #6b28b5;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 14px;
+}

@@ -1,0 +1,125 @@
+/* ======================= MEDIA PAGE CONTAINER ======================= */
+.media-container {
+  background: url("/Users/anishakumari/Downloads/project/public/Media.jpg") no-repeat center center / cover;
+  min-height: 100vh;
+  padding: 3rem 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* ======================= TITLE ======================= */
+.media-title {
+  font-size: 3.5rem;
+  margin-bottom: 2.5rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+  letter-spacing: 1px;
+}
+
+/* ======================= MAIN CONTENT WRAPPER ======================= */
+.media-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* ======================= STUDIO SECTIONS ======================= */
+.studio-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+}
+
+/* ======================= STUDIO CARD ======================= */
+.studio-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f8f8 100%);
+  color: #333;
+  padding: 1.5rem;
+  border-radius: 12px;
+  width: 260px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.studio-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.studio-card.selected {
+  border: 3px solid #007bff;
+  box-shadow: 0 0 15px #007bff66;
+}
+
+/* ======================= CHECKBOX ======================= */
+.studio-checkbox {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  transform: scale(1.4);
+}
+
+/* ======================= STUDIO INFO ======================= */
+.studio-info label {
+  font-weight: 600;
+  font-size: 1.05rem;
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.studio-info p {
+  margin: 0.2rem 0 0.5rem;
+  font-size: 0.95rem;
+}
+
+/* ======================= MEDIA OPTIONS ======================= */
+.media-options {
+  width: 300px;
+  background-color: rgba(0, 0, 0, 0.65);
+  border-radius: 12px;
+  padding: 2rem;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  font-size: 1.1rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.media-options label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 500;
+}
+
+/* ======================= BUTTON ======================= */
+.book-button {
+  margin-top: 2.5rem;
+  padding: 0.9rem 2.2rem;
+  background-color: #00d084;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 208, 132, 0.4);
+}
+
+.book-button:hover {
+  background-color: #00b374;
+  transform: scale(1.05);
+}

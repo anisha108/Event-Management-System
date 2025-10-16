@@ -1,0 +1,92 @@
+.menu-container {
+  background: url("/Users/anishakumari/Downloads/project/public/Menu.jpg") no-repeat center center/cover;
+  background-attachment: fixed; /* Keeps the background fixed while content scrolls */
+  min-height: 100vh;
+  padding: 4rem 3rem; /* Increased padding for better spacing */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Arial', sans-serif;
+  color: #7b1e1e;
+  text-align: center;
+}
+
+.menu-title {
+  font-size: 3.5rem; /* Increased size for better prominence */
+  font-family: 'Brush Script MT', cursive;
+  margin-bottom: 2rem;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4); /* Added shadow for better readability */
+}
+
+.menu-card {
+  background-color: rgba(255, 233, 233, 0.8); /* Semi-transparent light pink with reduced opacity */
+  padding: 2.5rem 3rem;
+  border-radius: 12px; /* Slightly rounder corners */
+  width: 90%;
+  max-width: 700px;
+  text-align: left;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+  transition: transform 0.3s ease; /* Smooth hover transition */
+}
+
+.menu-card:hover {
+  transform: translateY(-5px); /* Slight hover effect for interaction */
+}
+
+.menu-heading {
+  text-align: center;
+  font-size: 2rem;
+  font-family: 'Cursive', sans-serif;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #cc6666;
+  padding-bottom: 0.5rem;
+  color: #7b1e1e;
+}
+
+.category-title {
+  font-size: 1.4rem; /* Slightly larger for better readability */
+  margin-top: 1.5rem;
+  font-weight: bold;
+  color: #7b1e1e;
+  border-bottom: 1px solid #cc6666;
+  padding-bottom: 0.5rem;
+}
+
+.menu-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.menu-item {
+  width: 45%;
+  font-size: 1.2rem; /* Slightly larger font for items */
+  line-height: 1.5; /* Improved readability */
+}
+
+.next-button {
+  margin-top: 2.5rem;
+  display: block;
+  width: 100%;
+  background-color: #7b1e1e;
+  color: white;
+  padding: 0.85rem;
+  border: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.next-button:hover {
+  background-color: #cc6666;
+  transform: scale(1.05); /* Subtle scale effect on hover */
+}
+
+.next-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

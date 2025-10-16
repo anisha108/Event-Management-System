@@ -1,0 +1,128 @@
+/* Venue.module.css */
+
+/* The main container for the venue selection page */
+.venueContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url("/Users/anishakumari/Downloads/project/public/Ven.jpg") center/cover no-repeat; /* Make sure the image path is relative */
+  padding: 20px;
+  background-attachment: fixed; /* Add parallax effect */
+  background-color: rgba(0, 0, 0, 0.5); /* Darken the background slightly */
+}
+
+/* The card that holds the form and content */
+.venueCard {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  opacity: 0.9; /* Slightly transparent for a modern effect */
+}
+
+/* Title styling for the form */
+.title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Form layout */
+.venueForm {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Input and textarea fields */
+.venueForm input,
+.venueForm textarea {
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Textarea for any special requests or notes */
+.venueForm textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Styling for radio buttons */
+.radioGroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+/* Label styling for radio buttons */
+.radioGroup label {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  font-size: 16px;
+  color: #555;
+}
+
+/* Space between radio button and text */
+.radioGroup input[type="radio"] {
+  margin-right: 10px;
+  transform: scale(1.2); /* Slightly increase the radio button size */
+}
+
+/* Submit button styling */
+.submitBtn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+  align-self: center; /* Center the button */
+}
+
+/* Hover effect for submit button */
+.submitBtn:hover {
+  background-color: #45a049;
+}
+
+/* Image container to display selected venue image */
+.imageContainer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.venueImage {
+  max-width: 100%;
+  max-height: 300px;
+  object-fit: cover; /* Ensure image fits within container without distortion */
+  border-radius: 5px; /* Optional: rounded corners for the image */
+  margin-top: 10px;
+}
+
+/* Responsive design for mobile screens */
+@media (max-width: 768px) {
+  .venueCard {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .submitBtn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
